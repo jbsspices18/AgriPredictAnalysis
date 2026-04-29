@@ -1,0 +1,8 @@
+pandas
+requests
+scikit-learn
+numpy
+matplotlib
+xgboost
+pymongo
+python-dotenv

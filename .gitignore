@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+
+# Data files
+*.csv
+*.json
+
+# Data/Output Directories
+model_datasets/
+model_datasets_cleaned/
+recovered_data/
+recovered_data2/
+correlation_diagnostics/
+plots/
+
+# IDE / Tools
+.claude/
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+*.swp
